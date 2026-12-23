@@ -142,7 +142,11 @@ En català, castellà, italià i anglès, amb tema clar i fosc.
 
 ## Novetats
 
-**Versió actual: 1.0.0** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 1.0.1** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 1.0.1 · 23/12/2026
+
+- Corregit: en obrir «La teva empresa» s’esborraven el nom, les dades i el logotip.
 
 ### 1.0.0 · 22/12/2026
 

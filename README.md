@@ -142,7 +142,11 @@ En español, catalán, italiano e inglés, con tema claro y oscuro.
 
 ## Novedades
 
-**Versión actual: 1.0.0** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 1.0.1** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 1.0.1 · 23/12/2026
+
+- Corregido: al abrir «Tu empresa» se borraban el nombre, los datos y el logo.
 
 ### 1.0.0 · 22/12/2026
 
