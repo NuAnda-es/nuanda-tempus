@@ -62,11 +62,17 @@ En el calendario ves de un vistazo qué días has trabajado y para quién. El re
 
 Los cambios quedan anotados en un historial. Es útil cuando varias personas trabajan en el mismo proyecto.
 
+## También en tu teléfono Android
+
+La app NuAnda Tempus está disponible en Google Play, para Android 8 o posterior. Se descarga gratis y se abre con tu licencia: una sola para el ordenador y el teléfono, hasta 2 dispositivos.
+
+Para conectarlos, abre «Ajustes › Teléfono» en el ordenador y lee el código QR con la app. Tus horas viajan cifradas y nosotros no podemos leerlas.
+
 ## Varias personas y más de un ordenador
 
 Cada persona tiene su cronómetro y entra con su PIN. Quien no es titular ve solo sus propias horas y no ve los importes.
 
-Los datos están en tu ordenador, no en un servidor nuestro. Si trabajas con dos equipos, los compartes con una carpeta de OneDrive, Dropbox o Google Drive, y puedes cifrar lo que se guarda en ella.
+Los datos están en tu ordenador. Si trabajas con dos equipos, los compartes con una carpeta de OneDrive, Dropbox o Google Drive, y puedes cifrar lo que se guarda en ella.
 
 ## Cómo empezar a controlar las horas
 
@@ -87,7 +93,7 @@ Si además quieres facturar esas horas, NuAnda Gestión emite facturas VERI*FACT
 - **Horas que se acumulan o caducan.** Tú decides qué pasa con las horas sin usar. Si se acumulan, eliges hasta cuándo valen.
 - **Avisos a tiempo.** Te avisa al 75, al 90 y al 100 % de las horas, y también cuando hay horas a punto de caducar. Los porcentajes se cambian.
 - **Informes con tu logotipo.** Por cliente, proyecto, tarea o fechas, en PDF, Excel y CSV, y en el idioma del cliente.
-- **Tus datos, en tu ordenador.** Funciona sin internet y hace una copia de seguridad cada día. Si quieres, compartes los datos con otro ordenador a través de una carpeta en la nube.
+- **Tus datos, en tu ordenador.** Funciona sin internet y hace una copia de seguridad cada día. Si quieres, compartes los datos con otro ordenador o con tu teléfono Android.
 
 ## Para quién es
 
@@ -95,7 +101,7 @@ Para agencias, autónomos y técnicos que venden mantenimiento, soporte o consul
 
 ## Sistemas
 
-Windows, macOS
+Windows, macOS, Android
 
 ## Instalación
 
@@ -117,10 +123,10 @@ Como tú decidas. En cada proyecto eliges si las horas sin usar se pierden o se 
 No está hecho para eso. NuAnda Tempus cuenta las horas que dedicas a cada cliente. El registro de jornada obligatorio de los trabajadores tiene sus propios requisitos.
 
 **¿Necesito internet?**  
-Para trabajar, no. Necesitas conexión para activar el código, renovar la licencia y descargar las actualizaciones.
+Para trabajar, no. Necesitas conexión para activar el código, renovar la licencia, descargar las actualizaciones y compartir las horas con el teléfono.
 
 **¿Dónde se guardan los datos?**  
-En tu ordenador, con una copia de seguridad diaria que puedes restaurar. Solo salen de él si activas una carpeta compartida.
+En tu ordenador, con una copia de seguridad diaria que puedes restaurar. Solo salen de él si activas una carpeta compartida o conectas el teléfono; en ese caso pasan cifrados por nuestro servidor.
 
 **¿Pueden usarlo varias personas?**  
 Sí. Cada una tiene su cronómetro y su PIN. Solo el titular ve las horas de todos y los importes.
@@ -130,6 +136,9 @@ No. Prepara informes con las horas y los importes. Para facturar tienes NuAnda G
 
 **¿Funciona en Mac?**  
 Sí. Hay un instalador para Windows y otro para Mac con chip Apple (M1 o posterior) y macOS 13 o posterior.
+
+**¿Hay versión para el móvil?**  
+Sí, para Android 8 o posterior, en Google Play. Usa la misma licencia que el ordenador, hasta 2 dispositivos.
 
 **¿Qué hago si el Mac no abre el instalador?**  
 El instalador para Mac no lleva certificado de Apple: se firma en tu propio Mac durante la instalación. La primera vez, haz doble clic en el archivo .pkg y cierra el aviso de macOS. Después ve a Ajustes del Sistema › Privacidad y seguridad, pulsa «Abrir igualmente» y confirma con la contraseña del Mac.
@@ -142,7 +151,11 @@ En español, catalán, italiano e inglés, con tema claro y oscuro.
 
 ## Novedades
 
-**Versión actual: 1.0.1** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 1.1.0** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 1.1.0 · 23/12/2026
+
+- Nuevo: conecta el teléfono con un código QR y encuentra las mismas horas en los dos.
 
 ### 1.0.1 · 23/12/2026
 

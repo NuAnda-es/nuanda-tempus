@@ -62,11 +62,17 @@ Al calendari veus d'un cop d'ull quins dies has treballat i per a qui. El regist
 
 Els canvis queden anotats en un historial. Va bé quan diverses persones treballen en el mateix projecte.
 
+## També al teu telèfon Android
+
+L'app NuAnda Tempus està disponible a Google Play, per a Android 8 o posterior. Es baixa gratis i s'obre amb la teva llicència: una de sola per a l'ordinador i el telèfon, fins a 2 dispositius.
+
+Per connectar-los, obre «Configuració › Telèfon» a l'ordinador i llegeix el codi QR amb l'app. Les teves hores viatgen xifrades i nosaltres no les podem llegir.
+
 ## Diverses persones i més d'un ordinador
 
 Cada persona té el seu cronòmetre i entra amb el seu PIN. Qui no és titular veu només les seves hores i no veu els imports.
 
-Les dades són al teu ordinador, no en un servidor nostre. Si treballes amb dos equips, les comparteixes amb una carpeta de OneDrive, Dropbox o Google Drive, i pots xifrar el que s'hi desa.
+Les dades són al teu ordinador. Si treballes amb dos equips, les comparteixes amb una carpeta de OneDrive, Dropbox o Google Drive, i pots xifrar el que s'hi desa.
 
 ## Com començar a controlar les hores
 
@@ -87,7 +93,7 @@ Si a més vols facturar aquestes hores, NuAnda Gestión emet factures VERI*FACTU
 - **Hores que s'acumulen o caduquen.** Tu decideixes què passa amb les hores sense fer servir. Si s'acumulen, tries fins quan valen.
 - **Avisos a temps.** T'avisa al 75, al 90 i al 100 % de les hores, i també quan hi ha hores a punt de caducar. Els percentatges es poden canviar.
 - **Informes amb el teu logotip.** Per client, projecte, tasca o dates, en PDF, Excel i CSV, i en l'idioma del client.
-- **Les teves dades, al teu ordinador.** Funciona sense internet i fa una còpia de seguretat cada dia. Si vols, comparteixes les dades amb un altre ordinador a través d'una carpeta al núvol.
+- **Les teves dades, al teu ordinador.** Funciona sense internet i fa una còpia de seguretat cada dia. Si vols, comparteixes les dades amb un altre ordinador o amb el teu telèfon Android.
 
 ## Per a qui és
 
@@ -95,7 +101,7 @@ Per a agències, autònoms i tècnics que venen manteniment, suport o consultori
 
 ## Sistemes
 
-Windows, macOS
+Windows, macOS, Android
 
 ## Instal·lació
 
@@ -117,10 +123,10 @@ Com tu decideixis. A cada projecte tries si les hores sense fer servir es perden
 No està fet per a això. NuAnda Tempus compta les hores que dediques a cada client. El registre de jornada obligatori dels treballadors té els seus propis requisits.
 
 **Necessito internet?**  
-Per treballar, no. Necessites connexió per activar el codi, renovar la llicència i baixar les actualitzacions.
+Per treballar, no. Necessites connexió per activar el codi, renovar la llicència, baixar les actualitzacions i compartir les hores amb el telèfon.
 
 **On es desen les dades?**  
-Al teu ordinador, amb una còpia de seguretat diària que pots restaurar. Només en surten si actives una carpeta compartida.
+Al teu ordinador, amb una còpia de seguretat diària que pots restaurar. Només en surten si actives una carpeta compartida o connectes el telèfon; en aquest cas passen xifrades pel nostre servidor.
 
 **El poden fer servir diverses persones?**  
 Sí. Cadascuna té el seu cronòmetre i el seu PIN. Només el titular veu les hores de tothom i els imports.
@@ -130,6 +136,9 @@ No. Prepara informes amb les hores i els imports. Per facturar tens NuAnda Gesti
 
 **Funciona en Mac?**  
 Sí. Hi ha un instal·lador per a Windows i un altre per a Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior.
+
+**Hi ha versió per al mòbil?**  
+Sí, per a Android 8 o posterior, a Google Play. Fa servir la mateixa llicència que l'ordinador, fins a 2 dispositius.
 
 **Què faig si el Mac no obre l'instal·lador?**  
 L'instal·lador per a Mac no porta certificat d'Apple: se signa al teu propi Mac durant la instal·lació. La primera vegada, fes doble clic al fitxer .pkg i tanca l'avís de macOS. Després ves a Configuració del Sistema › Privacitat i seguretat, fes clic a «Obre igualment» i confirma amb la contrasenya del Mac.
@@ -142,7 +151,11 @@ En català, castellà, italià i anglès, amb tema clar i fosc.
 
 ## Novetats
 
-**Versió actual: 1.0.1** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 1.1.0** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 1.1.0 · 23/12/2026
+
+- Nou: connecta el telèfon amb un codi QR i troba les mateixes hores a tots dos.
 
 ### 1.0.1 · 23/12/2026
 

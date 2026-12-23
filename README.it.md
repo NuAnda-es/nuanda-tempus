@@ -62,11 +62,17 @@ Nel calendario vedi a colpo d'occhio in quali giorni hai lavorato e per chi. Il 
 
 Le modifiche restano annotate in una cronologia. È comodo quando più persone lavorano allo stesso progetto.
 
+## Anche sul tuo telefono Android
+
+L'app NuAnda Tempus è disponibile su Google Play, per Android 8 o successivo. Si scarica gratis e si apre con la tua licenza: una sola per computer e telefono, fino a 2 dispositivi.
+
+Per collegarli, apri «Impostazioni › Telefono» sul computer e leggi il codice QR con l'app. Le tue ore viaggiano cifrate e noi non possiamo leggerle.
+
 ## Più persone e più di un computer
 
 Ogni persona ha il suo cronometro ed entra con il suo PIN. Chi non è titolare vede solo le proprie ore e non vede gli importi.
 
-I dati stanno sul tuo computer, non su un nostro server. Se lavori con due computer li condividi con una cartella di OneDrive, Dropbox o Google Drive, e puoi cifrare quello che ci finisce dentro.
+I dati stanno sul tuo computer. Se lavori con due computer li condividi con una cartella di OneDrive, Dropbox o Google Drive, e puoi cifrare quello che ci finisce dentro.
 
 ## Come cominciare a controllare le ore
 
@@ -87,7 +93,7 @@ Se segui i siti dei tuoi clienti, guarda anche NuAnda Nexus, il nostro client SF
 - **Ore che si accumulano o scadono.** Decidi tu che fine fanno le ore non usate. Se si accumulano, scegli fino a quando valgono.
 - **Avvisi in tempo utile.** Ti avvisa al 75, al 90 e al 100 % delle ore, e anche quando ci sono ore in scadenza. Le percentuali si possono cambiare.
 - **Resoconti con il tuo logo.** Per cliente, progetto, compito o date, in PDF, Excel e CSV, e nella lingua del cliente.
-- **I tuoi dati, sul tuo computer.** Funziona senza internet e fa una copia di sicurezza ogni giorno. Se vuoi, condividi i dati con un altro computer tramite una cartella nel cloud.
+- **I tuoi dati, sul tuo computer.** Funziona senza internet e fa una copia di sicurezza ogni giorno. Se vuoi, condividi i dati con un altro computer o con il tuo telefono Android.
 
 ## Per chi è
 
@@ -95,7 +101,7 @@ Per agenzie, liberi professionisti e tecnici che vendono manutenzione, assistenz
 
 ## Sistemi
 
-Windows, macOS
+Windows, macOS, Android
 
 ## Installazione
 
@@ -117,10 +123,10 @@ Come preferisci. In ogni progetto scegli se le ore non usate si perdono o si acc
 Non è fatto per questo. NuAnda Tempus conta le ore che dedichi a ogni cliente. La rilevazione delle presenze dei dipendenti ha requisiti suoi.
 
 **Serve internet?**  
-Per lavorare no. La connessione serve per attivare il codice, rinnovare la licenza e scaricare gli aggiornamenti.
+Per lavorare no. La connessione serve per attivare il codice, rinnovare la licenza, scaricare gli aggiornamenti e condividere le ore con il telefono.
 
 **Dove vengono salvati i dati?**  
-Sul tuo computer, con una copia di sicurezza ogni giorno che puoi ripristinare. Escono da lì solo se attivi una cartella condivisa.
+Sul tuo computer, con una copia di sicurezza ogni giorno che puoi ripristinare. Escono da lì solo se attivi una cartella condivisa o colleghi il telefono; in quel caso passano cifrati dal nostro server.
 
 **Possono usarlo più persone?**  
 Sì. Ognuna ha il suo cronometro e il suo PIN. Solo il titolare vede le ore di tutti e gli importi.
@@ -130,6 +136,9 @@ No. Prepara resoconti con le ore e gli importi, da usare quando fatturi con il t
 
 **Funziona su Mac?**  
 Sì. C'è un installatore per Windows e uno per Mac con chip Apple (M1 o successivo) e macOS 13 o successivo.
+
+**C'è una versione per il telefono?**  
+Sì, per Android 8 o successivo, su Google Play. Usa la stessa licenza del computer, fino a 2 dispositivi.
 
 **Cosa faccio se il Mac non apre l'installatore?**  
 L'installatore per Mac non ha un certificato Apple: viene firmato sul tuo Mac durante l'installazione. La prima volta fai doppio clic sul file .pkg e chiudi l'avviso di macOS. Poi vai in Impostazioni di Sistema › Privacy e sicurezza, fai clic su «Apri comunque» e conferma con la password del Mac.
@@ -142,7 +151,11 @@ In italiano, spagnolo, catalano e inglese, con tema chiaro e scuro.
 
 ## Novità
 
-**Versione attuale: 1.0.1** (23/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 1.1.0** (23/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 1.1.0 · 23/12/2026
+
+- Novità: collega il telefono con un codice QR e ritrovi le stesse ore su tutti e due.
 
 ### 1.0.1 · 23/12/2026
 
